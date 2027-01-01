@@ -57,7 +57,7 @@ export default function LoginPage() {
             <div className="mx-auto flex size-12 items-center justify-center rounded-2xl bg-foreground text-background"><BrandMark /></div>
             <div className="space-y-1">
               <CardTitle className="text-xl">Sign in</CardTitle>
-              <CardDescription>Sign in to your DevPilot account.</CardDescription>
+              <CardDescription>Sign in to your RepoMind account.</CardDescription>
             </div>
           </CardHeader>
           <CardContent>
@@ -76,7 +76,7 @@ export default function LoginPage() {
                 Sign in
               </Button>
               <p className="text-center text-sm text-muted-foreground">
-                New to DevPilot?{" "}
+                New to RepoMind?{" "}
                 <Link href="/register" className="font-medium text-foreground underline-offset-4 hover:underline">
                   Create an account
                 </Link>

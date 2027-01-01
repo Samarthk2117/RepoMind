@@ -68,11 +68,11 @@ export function AppShell({
               <SidebarMenuButton
                 size="lg"
                 render={<Link href="/dashboard" />}
-                tooltip="DevPilot"
+                tooltip="RepoMind"
               >
                 <DevPilotIcon className="size-8 rounded-[10px]" />
                 <div className="grid flex-1 text-left text-sm leading-tight">
-                  <span className="truncate font-semibold">DevPilot</span>
+                  <span className="truncate font-semibold">RepoMind</span>
                   <span className="truncate text-xs text-muted-foreground">
                     Chat with your code
                   </span>
@@ -153,7 +153,7 @@ export function AppShell({
                           {user?.displayName}
                         </span>
                         <span className="text-xs text-muted-foreground">
-                          DevPilot account
+                          RepoMind account
                         </span>
                       </div>
                     </DropdownMenuLabel>
@@ -218,7 +218,7 @@ export function BrandMark({ className }: { className?: string }) {
       )}
     >
       <DevPilotIcon className="size-8 rounded-[10px]" />
-      <span className="font-heading text-[1.05rem] leading-none">DevPilot</span>
+      <span className="font-heading text-[1.05rem] leading-none">RepoMind</span>
     </div>
   );
 }

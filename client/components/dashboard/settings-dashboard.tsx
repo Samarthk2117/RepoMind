@@ -55,7 +55,7 @@ export function SettingsDashboard() {
       <Card>
         <CardHeader>
           <CardTitle>Profile</CardTitle>
-          <CardDescription>Your local DevPilot account and repository connection.</CardDescription>
+          <CardDescription>Your RepoMind account and repository connection.</CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="flex items-center gap-4">
@@ -134,7 +134,7 @@ export function SettingsDashboard() {
         <CardHeader>
           <CardTitle>Appearance</CardTitle>
           <CardDescription>
-            Customize how DevPilot looks on your device.
+            Customize how RepoMind looks on your device.
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
