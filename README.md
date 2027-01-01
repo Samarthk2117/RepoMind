@@ -1,6 +1,6 @@
-# DevPilot
+# RepoMind
 
-DevPilot indexes GitHub repositories in PostgreSQL/pgvector and lets you ask questions about their code with Gemini.
+RepoMind indexes GitHub repositories in PostgreSQL/pgvector and lets you ask questions about their code with Gemini.
 
 ## Run locally on Windows
 
