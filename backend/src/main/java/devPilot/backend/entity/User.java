@@ -29,6 +29,12 @@ public class User {
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
+    @Column(name = "username", unique = true, length = 32)
+    private String username;
+
+    @Column(name = "password_hash", length = 100)
+    private String passwordHash;
+
     @Column(name = "github_id", unique = true)
     private Long githubId;
 

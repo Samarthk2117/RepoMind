@@ -2,10 +2,10 @@ export type IndexStatus = "PENDING" | "INDEXING" | "READY" | "FAILED";
 
 export type User = {
   id: string;
-  githubId: number;
-  githubUsername: string;
+  username: string;
   displayName: string;
   avatarUrl: string | null;
+  githubConnected: boolean;
 };
 
 export type Repository = {
@@ -107,6 +107,11 @@ export async function apiFetch<T>(
 }
 
 export const api = {
+  register: (username: string, password: string) =>
+    apiFetch<User>("/api/auth/register", {
+      method: "POST",
+      body: JSON.stringify({ username, password }),
+    }),
   login: (username: string, password: string) =>
     apiFetch<User>("/api/auth/login", {
       method: "POST",
@@ -116,6 +121,11 @@ export const api = {
   logout: () =>
     apiFetch<void>("/api/auth/logout", {
       method: "POST",
+    }),
+  saveGithubToken: (token: string) =>
+    apiFetch<User>("/api/auth/github-token", {
+      method: "PUT",
+      body: JSON.stringify({ token }),
     }),
 
   listRepos: (refresh = true) =>

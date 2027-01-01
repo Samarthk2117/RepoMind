@@ -136,7 +136,7 @@ export function AppShell({
                       {user?.displayName}
                     </span>
                     <span className="truncate text-xs text-muted-foreground">
-                      @{user?.githubUsername}
+                      @{user?.username}
                     </span>
                   </div>
                 </DropdownMenuTrigger>
@@ -153,7 +153,7 @@ export function AppShell({
                           {user?.displayName}
                         </span>
                         <span className="text-xs text-muted-foreground">
-                          Connected via GitHub
+                          DevPilot account
                         </span>
                       </div>
                     </DropdownMenuLabel>

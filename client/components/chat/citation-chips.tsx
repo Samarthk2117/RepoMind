@@ -27,7 +27,11 @@ export function CitationChips({
   if (!citations.length) return null;
 
   return (
-    <div className="flex flex-wrap gap-1.5 pt-1">
+    <div
+      className="flex flex-wrap items-center gap-1.5 pt-1"
+      aria-label="Answer sources"
+    >
+      <span className="mr-1 text-xs text-muted-foreground">Sources</span>
       {citations.map((citation, index) => (
         <Badge
           key={`${citation.filePath}-${index}`}
@@ -43,7 +47,13 @@ export function CitationChips({
         >
           <span className="truncate">
             {citation.filePath}
-            {citation.startLine != null ? `:${citation.startLine}` : ""}
+            {citation.startLine != null
+              ? `:${citation.startLine}${
+                  citation.endLine != null && citation.endLine !== citation.startLine
+                    ? `–${citation.endLine}`
+                    : ""
+                }`
+              : ""}
           </span>
           <ExternalLink className="size-3 opacity-60" />
         </Badge>

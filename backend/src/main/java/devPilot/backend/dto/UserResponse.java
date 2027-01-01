@@ -4,10 +4,10 @@ import java.util.UUID;
 
 public record UserResponse(
     UUID id,
-    Long githubId,
-    String githubUsername,
+    String username,
     String displayName,
-    String avatarUrl
+    String avatarUrl,
+    boolean githubConnected
 ) {
 
   

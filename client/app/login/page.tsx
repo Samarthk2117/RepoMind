@@ -57,7 +57,7 @@ export default function LoginPage() {
             <div className="mx-auto flex size-12 items-center justify-center rounded-2xl bg-foreground text-background"><BrandMark /></div>
             <div className="space-y-1">
               <CardTitle className="text-xl">Sign in</CardTitle>
-              <CardDescription>Use the local account configured for this app.</CardDescription>
+              <CardDescription>Sign in to your DevPilot account.</CardDescription>
             </div>
           </CardHeader>
           <CardContent>
@@ -75,6 +75,12 @@ export default function LoginPage() {
                 {submitting && <Spinner className="mr-2 size-4" />}
                 Sign in
               </Button>
+              <p className="text-center text-sm text-muted-foreground">
+                New to DevPilot?{" "}
+                <Link href="/register" className="font-medium text-foreground underline-offset-4 hover:underline">
+                  Create an account
+                </Link>
+              </p>
             </form>
           </CardContent>
         </Card>

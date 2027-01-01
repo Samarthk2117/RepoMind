@@ -9,5 +9,6 @@ import devPilot.backend.entity.User;
 
 public interface UserRepository extends JpaRepository<User, UUID> {
     Optional<User> findByGithubId(Long githubId);
+    Optional<User> findByUsernameIgnoreCase(String username);
     Optional<User> findFirstByOrderByCreatedAtAsc();
 }
